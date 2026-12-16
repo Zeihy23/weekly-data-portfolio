@@ -1,0 +1,114 @@
+appointment_id,visit_date,status
+ a1 ,11/03/2026,Seen
+ a2 ,2026-11-05, completed 
+ a3 ,11/23/2026,Seen
+ a4 ,2026-11-16,Seen
+ a5 ,11/24/2026,Seen
+ a6 ,2026-11-04, completed 
+ a7 ,11/17/2026, completed 
+ a8 ,2026-11-27,Seen
+ a9 ,11/17/2026, completed 
+ a10 ,2026-11-12,Seen
+ a11 ,11/18/2026,Seen
+ a12 ,2026-11-17,Seen
+ a13 ,11/16/2026,Seen
+ a14 ,2026-11-27, completed 
+ a15 ,11/30/2026,Seen
+ a16 ,2026-11-15,Seen
+ a17 ,11/11/2026,Seen
+ a18 ,2026-11-02,Seen
+ a19 ,11/24/2026,Seen
+ a20 ,2026-11-15,Seen
+ a21 ,11/14/2026,Seen
+ a22 ,2026-11-30,Seen
+ a23 ,11/18/2026, completed 
+ a24 ,2026-11-08,Seen
+ a25 ,11/15/2026, completed 
+ a26 ,2026-11-24, completed 
+ a27 ,11/06/2026, completed 
+ a28 ,2026-11-19,Seen
+ a29 ,11/25/2026,Seen
+ a30 ,2026-11-19, completed 
+ a31 ,11/08/2026, completed 
+ a32 ,2026-11-11,Seen
+ a33 ,11/08/2026, completed 
+ a34 ,2026-11-27, completed 
+ a35 ,11/14/2026,Seen
+ a36 ,2026-11-26, completed 
+ a37 ,11/01/2026,Seen
+ a38 ,2026-11-15,Seen
+ a39 ,11/23/2026,Seen
+ a40 ,2026-11-28,Seen
+ a41 ,11/05/2026, completed 
+ a42 ,2026-11-02, completed 
+ a43 ,11/05/2026, completed 
+ a44 ,2026-11-02,Seen
+ a45 ,11/19/2026,Seen
+ a46 ,2026-11-16,Seen
+ a47 ,11/17/2026, completed 
+ a48 ,2026-11-12, completed 
+ a49 ,11/16/2026,Seen
+ a50 ,2026-11-20, completed 
+ a51 ,11/17/2026,Seen
+ a52 ,2026-11-08, completed 
+ a53 ,11/13/2026, completed 
+ a54 ,2026-11-07,Seen
+ a55 ,11/20/2026, completed 
+ a56 ,2026-11-21, completed 
+ a57 ,11/05/2026,Seen
+ a58 ,2026-11-01, completed 
+ a59 ,11/01/2026,Seen
+ a60 ,2026-11-01,Seen
+ a61 ,11/25/2026, completed 
+ a62 ,2026-11-25, completed 
+ a63 ,11/30/2026,Seen
+ a64 ,2026-11-15, completed 
+ a65 ,11/03/2026, completed 
+ a66 ,2026-11-14,Seen
+ a67 ,11/12/2026, completed 
+ a68 ,2026-11-03,Seen
+ a69 ,11/05/2026, completed 
+ a70 ,2026-11-16, completed 
+ a71 ,11/13/2026,Seen
+ a72 ,2026-11-27,Seen
+ a73 ,11/20/2026,Missed
+A73,2026-11-20,no-show
+ a74 ,2026-11-29,Missed
+A74,2026-11-29,no-show
+ a75 ,11/02/2026,Missed
+A75,2026-11-02,no-show
+ a76 ,2026-11-22,NO SHOW
+A76,2026-11-22,no-show
+ a77 ,11/13/2026,Missed
+A77,2026-11-13,no-show
+ a78 ,2026-11-04,NO SHOW
+A78,2026-11-04,no-show
+ a79 ,11/11/2026,Missed
+A79,2026-11-11,no-show
+ a80 ,2026-11-21,Missed
+A80,2026-11-21,no-show
+ a81 ,11/08/2026,NO SHOW
+ a82 ,2026-11-02,NO SHOW
+ a83 ,11/22/2026,Missed
+ a84 ,2026-11-01,NO SHOW
+ a85 ,11/27/2026,NO SHOW
+ a86 ,2026-11-01,Missed
+ a87 ,11/05/2026,NO SHOW
+ a88 ,2026-11-03,Missed
+ a89 ,11/17/2026,Missed
+ a90 ,2026-11-22,NO SHOW
+ a91 ,11/25/2026,Cancelled
+ a92 ,2026-11-10,Cancelled
+ a93 ,11/08/2026,Cancelled
+ a94 ,2026-11-04,Cancelled
+ a95 ,11/01/2026,Cancelled
+ a96 ,2026-11-08,canceled
+ a97 ,11/12/2026,canceled
+ a98 ,2026-11-06,Cancelled
+ a99 ,11/20/2026,canceled
+ a100 ,2026-11-01,Cancelled
+A101,11/31/2026,Seen
+,11/02/2026,Seen
+A102,11/03/2026,pending
+A103,11/04/2026,Seen
+A103,11/04/2026,Missed
