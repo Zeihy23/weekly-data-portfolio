@@ -1,0 +1,14 @@
+line,appointment_id,visit_date,status,reason
+75,A73,2026-11-20,no-show,duplicate
+77,A74,2026-11-29,no-show,duplicate
+79,A75,2026-11-02,no-show,duplicate
+81,A76,2026-11-22,no-show,duplicate
+83,A77,2026-11-13,no-show,duplicate
+85,A78,2026-11-04,no-show,duplicate
+87,A79,2026-11-11,no-show,duplicate
+89,A80,2026-11-21,no-show,duplicate
+110,A101,11/31/2026,Seen,invalid date
+111,,11/02/2026,Seen,missing ID
+112,A102,11/03/2026,pending,unknown status
+113,A103,11/04/2026,Seen,conflict
+114,A103,11/04/2026,Missed,conflict
