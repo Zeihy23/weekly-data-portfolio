@@ -1,0 +1,21 @@
+id,message,reference,prediction,reason
+1,My parcel is late,Delivery,Delivery,single match
+2,Tracking stopped updating,Delivery,Delivery,single match
+3,The courier went to the wrong address,Delivery,Delivery,single match
+4,My package is missing,Delivery,Delivery,single match
+5,Where is my delivery?,Delivery,Delivery,single match
+6,The blazer is too tight,Fit,Fit,single match
+7,Can I exchange for a larger size?,Fit,Fit,single match
+8,The trousers are too long,Fit,Fit,single match
+9,These sleeves are short,Fit,Fit,single match
+10,I was charged twice,Billing,Billing,single match
+11,My refund is overdue,Billing,Billing,single match
+12,The payment failed,Billing,Billing,single match
+13,The zipper broke,Quality,Quality,single match
+14,There is a stain on the skirt,Quality,Quality,single match
+15,The seam is coming apart,Quality,Quality,single match
+16,Tracking says delivered but I need a refund,Billing,Review,multiple matches
+17,The wrong size arrived with a broken zipper,Quality,Review,multiple matches
+18,My card was debited twice,Billing,Review,no match
+19,The hem unravelled after one wash,Quality,Review,no match
+20,My return label never arrived,Returns,Review,no match
