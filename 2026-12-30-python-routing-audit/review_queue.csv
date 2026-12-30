@@ -1,0 +1,6 @@
+id,message,reference,prediction,reason
+16,Tracking says delivered but I need a refund,Billing,Review,multiple matches
+17,The wrong size arrived with a broken zipper,Quality,Review,multiple matches
+18,My card was debited twice,Billing,Review,no match
+19,The hem unravelled after one wash,Quality,Review,no match
+20,My return label never arrived,Returns,Review,no match
