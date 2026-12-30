@@ -1,0 +1,7 @@
+category,tickets,automated,review,errors,coverage,auto_accuracy
+Billing,5,3,2,0,60.0%,100.0%
+Delivery,5,5,0,0,100.0%,100.0%
+Fit,4,4,0,0,100.0%,100.0%
+Quality,5,3,2,0,60.0%,100.0%
+Returns,1,0,1,0,0.0%,N/A
+Overall,20,15,5,0,75.0%,100.0%
